@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2529 >>
+stream
+0.11 0.25 0.56 rg
+0 712 612 80 re f
+BT
+/F2 18 Tf 1 1 1 rg
+44 756 Td (Data Structures & Algorithms) Tj
+/F1 10 Tf 0.85 0.92 1 rg
+0 -18 Td (Category: Computer Science  |  Instructor: Prof. Anita Rao  |  CloudEdu Study Notes) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 682 Td (1. Course Overview & Learning Objectives) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 676 m 568 676 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+44 658 Td (Covers Big-O asymptotic time/space complexity, arrays, stacks, queues, hash tables,) Tj
+0 -15 Td (binary search trees, graphs, and dynamic programming.) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 616 Td (2. Core Concepts, Formulas & Key Topics) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 610 m 568 610 l S
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 592 Td (* Asymptotic Complexity \(Big-O\)) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 577 Td (Measures growth rate of operations as input size N scales: O\(1\) < O\(log N\) <) Tj
+0 -15 Td (O\(N\) < O\(N log N\) < O\(N^2\).) Tj
+ET
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 543 Td (* Linear & Hierarchical Structures) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 528 Td (Stacks \(LIFO\), Queues \(FIFO\), Hash Maps \(O\(1\) average lookup\), and Balanced) Tj
+0 -15 Td (BSTs \(O\(log N\) search/insert\).) Tj
+ET
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 494 Td (* Graph Traversals \(BFS & DFS\)) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 479 Td (BFS uses a Queue for shortest unweighted paths; DFS uses recursion/Stack for) Tj
+0 -15 Td (cycle detection and topological sorting.) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 437 Td (3. Key Reference Notes / Expressions) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 431 m 568 431 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 413 Td (- Binary Search: O\(log N\) time, O\(1\) space | Merge Sort: O\(N log N\) worst-case) Tj
+0 -15 Td (time) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 379 Td (- Hash Table Lookup: Average O\(1\), Worst-case O\(N\) on collisions) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 352 Td (4. Practice Review Questions) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 346 m 568 346 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 328 Td (Q1. Compare Breadth-First Search \(BFS\) and Depth-First Search \(DFS\) memory) Tj
+0 -15 Td (usage on wide graphs.) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 294 Td (Q2. Why is Merge Sort guaranteed O\(N log N\) even in the worst case compared to) Tj
+0 -15 Td (unrandomized Quicksort?) Tj
+ET
+0.88 0.90 0.94 RG 0.8 w 44 48 m 568 48 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg
+44 34 Td (CloudEdu - Smart Cloud Education & Learning Platform | Subject Study Material) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002831 00000 n 
+0000002901 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2976
+%%EOF

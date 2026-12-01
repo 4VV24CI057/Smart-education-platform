@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2659 >>
+stream
+0.11 0.25 0.56 rg
+0 712 612 80 re f
+BT
+/F2 18 Tf 1 1 1 rg
+44 756 Td (Calculus & Linear Algebra) Tj
+/F1 10 Tf 0.85 0.92 1 rg
+0 -18 Td (Category: Mathematics  |  Instructor: Prof. Meera Iyer  |  CloudEdu Study Notes) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 682 Td (1. Course Overview & Learning Objectives) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 676 m 568 676 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+44 658 Td (This study guide summarizes differential and integral calculus alongside fundamental) Tj
+0 -15 Td (linear algebra including vectors, linear transformations, determinants, and) Tj
+0 -15 Td (eigenvalues.) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 601 Td (2. Core Concepts, Formulas & Key Topics) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 595 m 568 595 l S
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 577 Td (* Limits & Derivatives) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 562 Td (A derivative measures the instantaneous rate of change of a function f\(x\) as) Tj
+0 -15 Td (delta-x approaches zero, geometrically representing the tangent slope.) Tj
+ET
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 528 Td (* Definite Integrals & Fundamental Theorem) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 513 Td (Integration accumulates continuous quantities \(area under a curve\).) Tj
+0 -15 Td (Differentiation and integration are inverse operations.) Tj
+ET
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 479 Td (* Vectors, Matrices & Determinants) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 464 Td (Linear transformations map vectors in R^n. A zero determinant indicates space) Tj
+0 -15 Td (collapses to a lower dimension \(non-invertible singular matrix\).) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 422 Td (3. Key Reference Notes / Expressions) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 416 m 568 416 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 398 Td (- Derivative Definition: f'\(x\) = lim\(h->0\) [f\(x+h\) - f\(x\)] / h) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 379 Td (- Power Rule: d/dx \(x^n\) = n * x^\(n-1\) | Integral\(x^n dx\) = x^\(n+1\)/\(n+1\) + C) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 360 Td (- Eigenvalue Equation: A*v = lambda*v | det\(A - lambda*I\) = 0) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 333 Td (4. Practice Review Questions) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 327 m 568 327 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 309 Td (Q1. Explain why a square matrix with determinant 0 has no matrix inverse.) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 290 Td (Q2. Compute the derivative and indefinite integral of f\(x\) = 3x^2 + 4x - 5.) Tj
+ET
+0.88 0.90 0.94 RG 0.8 w 44 48 m 568 48 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg
+44 34 Td (CloudEdu - Smart Cloud Education & Learning Platform | Subject Study Material) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002961 00000 n 
+0000003031 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3106
+%%EOF

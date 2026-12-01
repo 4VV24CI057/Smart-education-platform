@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2504 >>
+stream
+0.11 0.25 0.56 rg
+0 712 612 80 re f
+BT
+/F2 18 Tf 1 1 1 rg
+44 756 Td (DevOps Engineering: Docker & Kubernetes) Tj
+/F1 10 Tf 0.85 0.92 1 rg
+0 -18 Td (Category: DevOps & Cloud  |  Instructor: Dr. K. Patel  |  CloudEdu Study Notes) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 682 Td (1. Course Overview & Learning Objectives) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 676 m 568 676 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+44 658 Td (Outlines containerization principles, Dockerfiles and layered images, CI/CD automated) Tj
+0 -15 Td (pipelines, and Kubernetes pods/deployments/services.) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 616 Td (2. Core Concepts, Formulas & Key Topics) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 610 m 568 610 l S
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 592 Td (* Containers vs Virtual Machines) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 577 Td (Docker containers share the host OS kernel using namespaces/cgroups, enabling) Tj
+0 -15 Td (millisecond startup and minimal memory overhead.) Tj
+ET
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 543 Td (* Multi-Stage Dockerfiles) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 528 Td (Separates build toolchains from tiny runtime images, drastically reducing) Tj
+0 -15 Td (attack surface and image pull size.) Tj
+ET
+BT
+/F2 10.5 Tf 0.10 0.12 0.18 rg
+52 494 Td (* Kubernetes Orchestration) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+64 479 Td (Manages Pods, ReplicaSets, rolling zero-downtime Deployments, and self-healing) Tj
+0 -15 Td (health probes across cluster nodes.) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 437 Td (3. Key Reference Notes / Expressions) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 431 m 568 431 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 413 Td (- Docker Workflow: Dockerfile -> docker build \(Image\) -> docker run \(Isolated) Tj
+0 -15 Td (Container\)) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 379 Td (- CI/CD Pipeline: Git Push -> Automated Test -> Build Bundle -> Deploy to) Tj
+0 -15 Td (Cloud Edge) Tj
+ET
+BT
+/F2 13 Tf 0.11 0.25 0.56 rg
+44 337 Td (4. Practice Review Questions) Tj
+ET
+0.82 0.86 0.94 RG 1 w
+44 331 m 568 331 l S
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 313 Td (Q1. How do Linux namespaces and cgroups isolate containerized applications?) Tj
+ET
+BT
+/F1 10.5 Tf 0.15 0.18 0.24 rg
+52 294 Td (Q2. Explain how Kubernetes ReplicaSets maintain desired pod availability) Tj
+0 -15 Td (during node failures.) Tj
+ET
+0.88 0.90 0.94 RG 0.8 w 44 48 m 568 48 l S
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg
+44 34 Td (CloudEdu - Smart Cloud Education & Learning Platform | Subject Study Material) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002806 00000 n 
+0000002876 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2951
+%%EOF
